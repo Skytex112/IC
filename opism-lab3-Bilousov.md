@@ -14,7 +14,7 @@
 | Ідентифікатор | s02|
 | Дата виконання | 14.12.2026|
 | Середовище | GitHub Codespaces |
-| Рядок `tcp_congestion_control` з виводу `up.sh` | |
+| Рядок `tcp_congestion_control` з виводу `up.sh` | net.ipv4.tcp_congestion_control = cubic |
 | Версія ядра | 6.8.0-1070-azure |
 
 ## Параметри варіанта
